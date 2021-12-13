@@ -1,8 +1,9 @@
 # 使用者案例
 
 ## Case 1
-| Use Case Id       | 1                                  |
+| 項目       | 敘述                                 |
 | ----------------- | ---------------------------------- |
+| Use Case Id       | 1                                  |
 | Use case name     | 訂購下單                           |
 | Description       | 消費者可以透過此平台向商家購買商品 |
 | Actors            | 消費者                             |
@@ -22,6 +23,7 @@
 | Special Rules | 無                                   |
 | Artifacts | 無                                   |
 | Use Case Glossay | 訂單資訊=商品+訂購人名字+訂購人電話+配送資料+金額 |
+
 
 ## Case 2
 | 項目        | 敘述                                  |
