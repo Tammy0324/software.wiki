@@ -24,22 +24,23 @@
 | Use Case Glossay | 訂單資訊=商品+訂購人名字+訂購人電話+配送資料+金額 |
 
 ## Case 2
-
-| Use case id      | 1     | 
-| Use case name   | 上架 |
-| Description     | 商家要把出售的商品放到平台   | 
-| Actors |商家  |
-| Assumptions    | 價格標錯     | 
-| Constraints | 要是此平台的會員 |
-| Priority|High  | 
-| Pre-condition     |先登入此平台 | 
-| Post-condition     |買家可以看到所上架的商品 | 
-| Basic Flow    |1.輸入商品資訊      | 
-|      |2.點擊上架      | 
-| Alternative Flow     |無      | 
-| Exceptional Flow     |標錯價格      | 
-| Include Use-case     |無      | 
-| Business Rules     |無      | 
-| Special Requirment     |非盜版商品      | 
-| Artifacts     |無      | 
-| Use case Glossary     |上架商品資訊=商品名稱+圖片+價格+數量+簡介      | 
+| Use Case Id        | 1                                  |
+| ------------------ | ---------------------------------- |
+| Use case id        | 1     | 
+| Use case name      | 上架 |
+| Description        | 商家要把出售的商品放到平台   | 
+| Actors             | 商家  |
+| Assumptions        | 價格標錯     | 
+| Constraints        | 要是此平台的會員 |
+| Priority           | High      | 
+| Pre-condition      | 先登入此平台 | 
+| Post-condition     | 買家可以看到所上架的商品 | 
+| Basic Flow         | 1.輸入商品資訊      | 
+|                    | 2.點擊上架      | 
+| Alternative Flow   | 無      | 
+| Exceptional Flow   | 標錯價格      | 
+| Include Use-case   | 無      | 
+| Business Rules     | 無      | 
+| Special Requirment | 非盜版商品      | 
+| Artifacts          | 無      | 
+| Use case Glossary  | 上架商品資訊=商品名稱+圖片+價格+數量+簡介      | 
