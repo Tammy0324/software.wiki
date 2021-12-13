@@ -28,7 +28,7 @@
 ## Case 2
 | 項目        | 敘述                                  |
 | ------------------ | ---------------------------------- |
-| Use case id        | 1     | 
+| Use case id        | 2     | 
 | Use case name      | 上架 |
 | Description        | 商家要把出售的商品放到平台   | 
 | Actors             | 商家  |
