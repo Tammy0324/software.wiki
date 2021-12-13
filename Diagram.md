@@ -6,4 +6,4 @@
 ![](https://i.imgur.com/RHTRcY1.jpg)
 
 ## Flow Diagram
-![]()
+![](https://i.imgur.com/2RaLfEE.png)
