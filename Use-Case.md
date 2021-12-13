@@ -22,3 +22,5 @@
 | Special Rules | 無                                   |
 | Artifacts | 無                                   |
 | Use Case Glossay | 訂單資訊=商品+訂購人名字+訂購人電話+配送資料+金額 |
+
+## Case 2
