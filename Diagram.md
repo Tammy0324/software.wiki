@@ -5,7 +5,7 @@
 ![](https://i.imgur.com/RHTRcY1.jpg)
 
 # Flow Diagram
-![](https://i.imgur.com/2RaLfEE.png)
+![](https://i.imgur.com/mBMfWP4.png)
 
 # Sequence Diagram
-![](https://i.imgur.com/JTFPJBY.png)
+![](https://i.imgur.com/jCThGtf.png)
