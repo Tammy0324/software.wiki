@@ -6,3 +6,6 @@
 
 # Flow Diagram
 ![](https://i.imgur.com/2RaLfEE.png)
+
+# Sequence Diagram
+![](https://i.imgur.com/JTFPJBY.png)
