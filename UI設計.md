@@ -34,3 +34,5 @@
 1. 加入收藏：使用者可以
 # 購物車UI
 # 購買頁面UI
+# 註冊界面UI
+![](https://i.imgur.com/mFJmD2g.png)
