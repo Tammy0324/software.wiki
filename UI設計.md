@@ -33,6 +33,7 @@
 1. 商品資料：顯示**商品名稱、商品價格、商品簡介、取貨及付款方式**等。
 1. 加入收藏：使用者可以
 # 購物車UI
+![](https://i.imgur.com/7TG87ow.png)
 # 購買頁面UI
 # 註冊界面UI
 ![](https://i.imgur.com/mpl4kdv.jpg)
