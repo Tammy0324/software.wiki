@@ -1,5 +1,5 @@
 # 主頁UI
-![](https://i.imgur.com/NQCwjTg.png)
+![](https://i.imgur.com/PQTR3sA.png)
 1. 系統LOGO/名稱：放上平台的LOGO或是名稱點即可回到主頁畫面。
 1. 搜尋欄：使用者可在此欄位內輸入欲搜尋的商品名稱並進行搜尋。
 1. 會員專區：
@@ -11,7 +11,7 @@
 1. 平台資訊：放上專案資訊，如：**製作團隊資訊**
 1. 客服專區：放上製作團隊的**E-mail**，以便使用者在遇到問題時能向提出製作團隊提出並及時解決。
 # 商品瀏覽UI
-![](https://i.imgur.com/uqgBrjU.png)
+![](https://i.imgur.com/I9J2q8d.png)
 1. 系統LOGO/名稱：放上平台的LOGO或是名稱點即可回到主頁畫面。
 1. 搜尋欄：使用者可在此欄位內輸入欲搜尋的商品名稱並進行搜尋。
 1. 會員專區：
@@ -33,9 +33,9 @@
 1. 商品資料：顯示**商品名稱、商品價格、商品簡介、取貨及付款方式**等。
 1. 加入收藏：使用者可以
 # 購物車UI
-![](https://i.imgur.com/7TG87ow.png)
+![](https://i.imgur.com/S3PsVKE.png)
 # 購買頁面UI
 # 註冊界面UI
-![](https://i.imgur.com/mpl4kdv.jpg)
+![](https://i.imgur.com/6qSlOIi.png)
 # 登入界面UI
-![](https://i.imgur.com/HdJEcWG.jpg)
+![](https://i.imgur.com/3SL2JXd.png)
